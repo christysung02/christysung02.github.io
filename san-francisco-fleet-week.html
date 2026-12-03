@@ -92,7 +92,6 @@
   .flat .stick { position:relative; height:auto; display:block; overflow:visible; }
   .flat .stick > .pad { padding-top:clamp(80px,10vh,110px); padding-bottom:clamp(96px,12vh,130px); }
   #navs .stick > .pad, #icons .stick > .pad { padding-bottom:40px; }
-  #iter .stick > .pad { padding-top:clamp(40px,6vh,64px); }
   .flat h2 { font-size:clamp(2rem,4.6vw,4.4rem); }
   .flat .spot .hole, .flat .ticks { display:none; }
   .flat .notes { gap:22px; }
@@ -258,9 +257,9 @@
   <p class="cap">Fleet Week brings air shows, ship tours, and concerts to San Francisco every October.</p>
 </div></div>
 <div id="tldr" class="dark"><div class="moves lessons dk" aria-label="Project summary">
-  <div class="lesson" style="--d:0s"><i>THE PROBLEM</i><b>Visitors got lost in the app.</b><p>Content had piled up for years. In testing, a military visitor took almost 7 minutes to find a restaurant discount.</p></div>
-  <div class="lesson" style="--d:.12s"><i>MY ROLE</i><b>Self-initiated, end to end.</b><p>I found the problems, pitched a redesign, and got my manager's approval. Then I tested, designed, built, and shipped it myself.</p></div>
-  <div class="lesson" style="--d:.24s"><i>THE IMPACT</i><b>A discount in under a minute.</b><p>The same task now takes less than a minute. The app reached 15.9K downloads, and its rating rose from 3.2 to 4.1.</p></div>
+  <div class="lesson" style="--d:0s"><i>THE PROBLEM</i><b>Visitors got lost in the app.</b></div>
+  <div class="lesson" style="--d:.12s"><i>MY ROLE</i><b>Self-initiated, end to end.</b></div>
+  <div class="lesson" style="--d:.24s"><i>THE IMPACT</i><b>A discount in under a minute.</b></div>
 </div></div>
 
 <section class="sec cream"><div class="pad">
@@ -341,10 +340,10 @@
   <p class="lede fade" style="max-width:760px;margin-top:clamp(18px,2.4vw,28px)">How might we help visitors find what they came for in a few taps, on a phone, outdoors? I grouped what I found into four areas and set one goal for each.</p>
   <div class="ticks" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></div>
   <div class="moves goals">
-    <div class="lesson" data-step="0" style="--d:0s"><i>GOAL 01 · USABILITY</i><b>Make every topic easy to find.</b><p><em>Problem</em>Discounts were buried, and categories repeated.</p><p><em>Approach</em>Restructure the information architecture.</p><span class="to">→ 04 NAVIGATION</span></div>
-    <div class="lesson" data-step="1" style="--d:.1s"><i>GOAL 02 · DESIRABILITY</i><b>Look like one official brand.</b><p><em>Problem</em>An outdated gray scheme and inconsistent details.</p><p><em>Approach</em>One color and type system for app and web.</p><span class="to">→ 05 VISUAL SYSTEM</span></div>
-    <div class="lesson" data-step="2" style="--d:.2s"><i>GOAL 03 · ACCESSIBILITY</i><b>Read clearly in the sun.</b><p><em>Problem</em>Small fonts, low contrast, and a confusing hierarchy.</p><p><em>Approach</em>Bigger type, higher contrast, clearer hierarchy.</p><span class="to">→ 06 READABILITY</span></div>
-    <div class="lesson" data-step="3" style="--d:.3s"><i>GOAL 04 · CREDIBILITY</i><b>Keep every detail current.</b><p><em>Problem</em>Information went out of date between years.</p><p><em>Approach</em>Update every page before each event.</p><span class="to">→ 07 LAUNCH</span></div>
+    <div class="lesson" data-step="0" style="--d:0s"><i>GOAL 01 · USABILITY</i><b>Make every topic easy to find.</b><span class="to">→ 04 NAVIGATION</span></div>
+    <div class="lesson" data-step="1" style="--d:.1s"><i>GOAL 02 · DESIRABILITY</i><b>Look like one official brand.</b><span class="to">→ 05 VISUAL SYSTEM</span></div>
+    <div class="lesson" data-step="2" style="--d:.2s"><i>GOAL 03 · ACCESSIBILITY</i><b>Read clearly in the sun.</b><span class="to">→ 06 READABILITY</span></div>
+    <div class="lesson" data-step="3" style="--d:.3s"><i>GOAL 04 · CREDIBILITY</i><b>Keep every detail current.</b><span class="to">→ 07 LAUNCH</span></div>
   </div>
   <div class="pair cons fade"><b>CONSTRAINTS</b><span>One person for design and development · Built in AppMachine, a template-based app builder · Had to launch before Fleet Week 2023</span></div>
 </div></div></section>
@@ -390,19 +389,6 @@
     <p class="cap">"Volunteers &amp; Fundr…" became "Volunteers".</p>
   </div>
 </div></section>
-
-<section class="sec dark flat" id="iter" data-steps="build" style="margin-top:0;border-radius:0"><div class="stick"><div class="pad">
-  <p class="eyebrow">ITERATION · THE DISCOUNT PATH</p>
-  <h2 data-w>Refined one screen at a time.</h2>
-  <p class="lede fade" style="max-width:760px;margin-top:clamp(18px,2.4vw,28px)">I ran several rounds of design and user testing on the path to a military discount. Each screen on that path got its own fix.</p>
-  <div class="ticks" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></div>
-  <div class="moves goals">
-    <div class="lesson" data-step="0" style="--d:0s"><i>STEP 01 · HOME</i><b>Fewer, clearer tiles.</b><p>I kept the most important categories, redesigned the icons, and renamed the titles.</p></div>
-    <div class="lesson" data-step="1" style="--d:.1s"><i>STEP 02 · LIBERTY GUIDE</i><b>Three clear doors.</b><p>A new layout, renamed titles on larger photos, and no extra categories.</p></div>
-    <div class="lesson" data-step="2" style="--d:.2s"><i>STEP 03 · DISCOUNTS</i><b>Say what the page is.</b><p>A "Discounts" title now sits at the top of the page.</p></div>
-    <div class="lesson" data-step="3" style="--d:.3s"><i>STEP 04 · EXCLUSIVE OFFERS</i><b>Highlight what matters.</b><p>Bold store names, short bullet points, and each special offer highlighted.</p></div>
-  </div>
-</div></div></section>
 
 <section class="sec cream flat" id="icons"><div class="stick"><div class="pad two wide">
   <div>
@@ -468,15 +454,14 @@
   <p class="eyebrow">08 — WHAT I LEARNED</p>
   <h2 data-w>Good structure beats more features.</h2>
   <div class="moves lessons">
-    <div class="lesson" style="--d:0s;background:var(--card)"><i>01 · INFORMATION ARCHITECTURE</i><b>Organize by task, not by department.</b><p style="color:#a9abb1">Visitors don't know how the event team is organized. They know what they want to do today.</p></div>
-    <div class="lesson" style="--d:.15s;background:var(--card)"><i>02 · DESIGN SYSTEM</i><b>Consistency builds trust.</b><p style="color:#a9abb1">Matching the app to the website and the brand made it feel official. Fewer one-off styles also made updates faster.</p></div>
-    <div class="lesson" style="--d:.3s;background:var(--card)"><i>03 · ACCESSIBILITY</i><b>Design for where it will be used.</b><p style="color:#a9abb1">People used the app outdoors, in the sun, often on the move. Bigger text, higher contrast, and labeled icons helped everyone.</p></div>
+    <div class="lesson" style="--d:0s;background:var(--card)"><i>01 · INFORMATION ARCHITECTURE</i><b>Organize by task, not by department.</b><p style="color:#a9abb1">Visitors know what they want to do today, not how the event team is organized.</p></div>
+    <div class="lesson" style="--d:.15s;background:var(--card)"><i>02 · DESIGN SYSTEM</i><b>Consistency builds trust.</b><p style="color:#a9abb1">Matching the app to the website and the brand made it feel official.</p></div>
+    <div class="lesson" style="--d:.3s;background:var(--card)"><i>03 · ACCESSIBILITY</i><b>Design for where it will be used.</b><p style="color:#a9abb1">Bigger text, higher contrast, and labeled icons helped people using the app outdoors, in the sun.</p></div>
   </div>
   <div class="quotes">
     <figure class="fade"><blockquote>"Her commitment to delivering a consistent user experience, backed by meticulous user testing and design iteration, is truly remarkable."</blockquote><figcaption>BAND COORDINATOR, SF FLEET WEEK</figcaption></figure>
     <figure class="fade" style="--d:.12s"><blockquote>"She came in with new ideas on how to improve our app, was attentive and responded in a timely manner, and always had a positive attitude."</blockquote><figcaption>OPERATIONS DIRECTOR, SF FLEET WEEK</figcaption></figure>
   </div>
-  <p class="closing fade">Even finding a military discount, once a <span style="color:inherit;white-space:nowrap">7-minute</span> search, <span>now takes under a minute.</span></p>
 </div></section>
 
 <section class="sec dark" style="margin-top:0;border-radius:0;border-top:1px solid rgba(255,255,255,.08)"><div class="more">
